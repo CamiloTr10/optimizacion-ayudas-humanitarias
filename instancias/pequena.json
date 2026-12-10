@@ -1,0 +1,178 @@
+{
+  "nombre": "Instancia pequeña (3 centros, 4 zonas, 3 tipos)",
+  "presupuesto_maximo": null,
+  "prioridades": {
+    "Crítica": 4,
+    "Alta": 3,
+    "Media": 2,
+    "Baja": 1
+  },
+  "tipos_ayuda": [
+    {
+      "nombre": "Agua (litros)",
+      "indivisible": false,
+      "peso_unitario": 1,
+      "importancia": 1
+    },
+    {
+      "nombre": "Kit de mercado",
+      "indivisible": true,
+      "peso_unitario": 12,
+      "importancia": 1
+    },
+    {
+      "nombre": "Kit de aseo",
+      "indivisible": true,
+      "peso_unitario": 2,
+      "importancia": 1
+    }
+  ],
+  "centros": [
+    {
+      "nombre": "Centro 01",
+      "activo": true,
+      "capacidad_despacho": 5814,
+      "inventario": {
+        "Agua (litros)": 1025.9,
+        "Kit de mercado": 595,
+        "Kit de aseo": 168
+      },
+      "reserva_minima": {
+        "Agua (litros)": 51,
+        "Kit de mercado": 30,
+        "Kit de aseo": 8
+      }
+    },
+    {
+      "nombre": "Centro 02",
+      "activo": true,
+      "capacidad_despacho": 3504,
+      "inventario": {
+        "Agua (litros)": 938.7,
+        "Kit de mercado": 193,
+        "Kit de aseo": 190
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 03",
+      "activo": true,
+      "capacidad_despacho": 2172,
+      "inventario": {
+        "Agua (litros)": 2047.8,
+        "Kit de mercado": 59,
+        "Kit de aseo": 0
+      },
+      "reserva_minima": {}
+    }
+  ],
+  "zonas": [
+    {
+      "nombre": "Zona 01",
+      "poblacion": 2002,
+      "prioridad": "Baja",
+      "demanda": {
+        "Kit de mercado": 486
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 02",
+      "poblacion": 927,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 2997.7,
+        "Kit de mercado": 175,
+        "Kit de aseo": 175
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 03",
+      "poblacion": 321,
+      "prioridad": "Media",
+      "demanda": {
+        "Agua (litros)": 935.8,
+        "Kit de mercado": 87,
+        "Kit de aseo": 96
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 04",
+      "poblacion": 408,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 1034.5,
+        "Kit de mercado": 100,
+        "Kit de aseo": 123
+      },
+      "cobertura_minima": 0.0
+    }
+  ],
+  "rutas": [
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 01",
+      "costo": 4.6,
+      "capacidad": 2005,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 01",
+      "costo": 3.4,
+      "capacidad": 2055,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 01",
+      "costo": 7.8,
+      "capacidad": 2162,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 02",
+      "costo": 2.6,
+      "capacidad": 3462,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 03",
+      "costo": 7.6,
+      "capacidad": 822,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 03",
+      "costo": 2.9,
+      "capacidad": 1003,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 04",
+      "costo": 3.7,
+      "capacidad": 2061,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 04",
+      "costo": 8.7,
+      "capacidad": 1699,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 04",
+      "costo": 2.9,
+      "capacidad": 1129,
+      "disponible": true
+    }
+  ]
+}

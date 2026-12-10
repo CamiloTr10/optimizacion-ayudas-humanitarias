@@ -1,0 +1,64 @@
+{
+  "nombre": "Escenario conceptual (3 centros, 5 zonas, 4 tipos)",
+  "presupuesto_maximo": null,
+  "prioridades": { "Crítica": 4, "Alta": 3, "Media": 2, "Baja": 1 },
+  "tipos_ayuda": [
+    { "nombre": "Agua", "indivisible": false, "peso_unitario": 1, "importancia": 1 },
+    { "nombre": "Kit de mercado", "indivisible": true, "peso_unitario": 10, "importancia": 1 },
+    { "nombre": "Kit de aseo", "indivisible": true, "peso_unitario": 3, "importancia": 1 },
+    { "nombre": "Kit de descanso", "indivisible": true, "peso_unitario": 5, "importancia": 1 }
+  ],
+  "centros": [
+    {
+      "nombre": "Centro Norte", "activo": true, "capacidad_despacho": 3500,
+      "inventario": { "Agua": 2000, "Kit de mercado": 100, "Kit de aseo": 150, "Kit de descanso": 60 },
+      "reserva_minima": { "Kit de descanso": 5 }
+    },
+    {
+      "nombre": "Centro Sur", "activo": true, "capacidad_despacho": 2800,
+      "inventario": { "Agua": 1500, "Kit de mercado": 80, "Kit de aseo": 100, "Kit de descanso": 40 }
+    },
+    {
+      "nombre": "Centro Este", "activo": true, "capacidad_despacho": 2000,
+      "inventario": { "Agua": 800, "Kit de mercado": 50, "Kit de aseo": 80, "Kit de descanso": 30 }
+    }
+  ],
+  "zonas": [
+    {
+      "nombre": "Zona 1", "poblacion": 1200, "prioridad": "Crítica", "cobertura_minima": 0.5,
+      "demanda": { "Agua": 1500, "Kit de mercado": 80, "Kit de aseo": 100, "Kit de descanso": 40 }
+    },
+    {
+      "nombre": "Zona 2", "poblacion": 900, "prioridad": "Alta",
+      "demanda": { "Agua": 1100, "Kit de mercado": 60, "Kit de aseo": 80, "Kit de descanso": 30 }
+    },
+    {
+      "nombre": "Zona 3", "poblacion": 700, "prioridad": "Media",
+      "demanda": { "Agua": 900, "Kit de mercado": 50, "Kit de aseo": 70, "Kit de descanso": 25 }
+    },
+    {
+      "nombre": "Zona 4", "poblacion": 500, "prioridad": "Alta",
+      "demanda": { "Agua": 600, "Kit de mercado": 40, "Kit de aseo": 60, "Kit de descanso": 20 }
+    },
+    {
+      "nombre": "Zona 5", "poblacion": 400, "prioridad": "Baja",
+      "demanda": { "Agua": 500, "Kit de mercado": 30, "Kit de aseo": 50, "Kit de descanso": 15 }
+    }
+  ],
+  "rutas": [
+    { "origen": "Centro Norte", "destino": "Zona 1", "costo": 2.0, "capacidad": 2000, "disponible": true },
+    { "origen": "Centro Norte", "destino": "Zona 2", "costo": 3.5, "capacidad": 1500, "disponible": true },
+    { "origen": "Centro Norte", "destino": "Zona 3", "costo": 5.0, "capacidad": 1200, "disponible": true },
+    { "origen": "Centro Norte", "destino": "Zona 4", "costo": 6.5, "capacidad": 800, "disponible": true },
+    { "origen": "Centro Norte", "destino": "Zona 5", "costo": 8.0, "capacidad": 600, "disponible": true },
+    { "origen": "Centro Sur", "destino": "Zona 1", "costo": 4.0, "capacidad": 1500, "disponible": true },
+    { "origen": "Centro Sur", "destino": "Zona 2", "costo": 2.5, "capacidad": 1200, "disponible": true },
+    { "origen": "Centro Sur", "destino": "Zona 3", "costo": 3.0, "capacidad": 1000, "disponible": false },
+    { "origen": "Centro Sur", "destino": "Zona 4", "costo": 3.5, "capacidad": 1000, "disponible": true },
+    { "origen": "Centro Sur", "destino": "Zona 5", "costo": 5.5, "capacidad": 700, "disponible": true },
+    { "origen": "Centro Este", "destino": "Zona 2", "costo": 6.0, "capacidad": 800, "disponible": true },
+    { "origen": "Centro Este", "destino": "Zona 3", "costo": 2.0, "capacidad": 1000, "disponible": true },
+    { "origen": "Centro Este", "destino": "Zona 4", "costo": 2.5, "capacidad": 900, "disponible": true },
+    { "origen": "Centro Este", "destino": "Zona 5", "costo": 3.0, "capacidad": 800, "disponible": true }
+  ]
+}

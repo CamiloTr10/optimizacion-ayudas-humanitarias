@@ -1,0 +1,185 @@
+{
+  "nombres": {
+    "x_C1_Z1_K1": "Centro A → Zona 1 (Kit familiar)",
+    "x_C1_Z2_K1": "Centro A → Zona 2 (Kit familiar)",
+    "x_C2_Z2_K1": "Centro B → Zona 2 (Kit familiar)"
+  },
+  "nodos": [
+    {
+      "id": 0,
+      "padre": null,
+      "rama": "raíz (relajación lineal)",
+      "Z_LP": 0.866667,
+      "valores": {
+        "x_C1_Z1_K1": 4.0,
+        "x_C1_Z2_K1": 2.666667,
+        "x_C2_Z2_K1": 3.333333
+      },
+      "cotas": {},
+      "accion": "Ramificar en x_C1_Z2_K1 = 2.6667",
+      "variables_fraccionarias": [
+        "x_C1_Z2_K1",
+        "x_C2_Z2_K1"
+      ],
+      "nivel": 0
+    },
+    {
+      "id": 1,
+      "padre": 0,
+      "rama": "x_C1_Z2_K1 ≤ 2",
+      "Z_LP": 0.82963,
+      "valores": {
+        "x_C1_Z1_K1": 4.0,
+        "x_C1_Z2_K1": 2.0,
+        "x_C2_Z2_K1": 3.333333
+      },
+      "cotas": {
+        "x_C1_Z2_K1": [
+          0,
+          2
+        ]
+      },
+      "accion": "Ramificar en x_C2_Z2_K1 = 3.3333",
+      "variables_fraccionarias": [
+        "x_C2_Z2_K1"
+      ],
+      "nivel": 1
+    },
+    {
+      "id": 2,
+      "padre": 1,
+      "rama": "x_C2_Z2_K1 ≤ 3",
+      "Z_LP": 0.811111,
+      "valores": {
+        "x_C1_Z1_K1": 4.0,
+        "x_C1_Z2_K1": 2.0,
+        "x_C2_Z2_K1": 3.0
+      },
+      "cotas": {
+        "x_C1_Z2_K1": [
+          0,
+          2
+        ],
+        "x_C2_Z2_K1": [
+          0,
+          3
+        ]
+      },
+      "accion": "Solución entera: nueva incumbente (cota inferior)",
+      "nivel": 2
+    },
+    {
+      "id": 3,
+      "padre": 1,
+      "rama": "x_C2_Z2_K1 ≥ 4",
+      "Z_LP": null,
+      "valores": {},
+      "cotas": {
+        "x_C1_Z2_K1": [
+          0,
+          2
+        ],
+        "x_C2_Z2_K1": [
+          4,
+          null
+        ]
+      },
+      "accion": "Podado por infactibilidad",
+      "nivel": 2
+    },
+    {
+      "id": 4,
+      "padre": 0,
+      "rama": "x_C1_Z2_K1 ≥ 3",
+      "Z_LP": 0.822222,
+      "valores": {
+        "x_C1_Z1_K1": 3.666667,
+        "x_C1_Z2_K1": 3.0,
+        "x_C2_Z2_K1": 3.0
+      },
+      "cotas": {
+        "x_C1_Z2_K1": [
+          3,
+          null
+        ]
+      },
+      "accion": "Ramificar en x_C1_Z1_K1 = 3.6667",
+      "variables_fraccionarias": [
+        "x_C1_Z1_K1"
+      ],
+      "nivel": 1
+    },
+    {
+      "id": 5,
+      "padre": 4,
+      "rama": "x_C1_Z1_K1 ≤ 3",
+      "Z_LP": 0.733333,
+      "valores": {
+        "x_C1_Z1_K1": 3.0,
+        "x_C1_Z2_K1": 3.0,
+        "x_C2_Z2_K1": 3.0
+      },
+      "cotas": {
+        "x_C1_Z2_K1": [
+          3,
+          null
+        ],
+        "x_C1_Z1_K1": [
+          0,
+          3
+        ]
+      },
+      "accion": "Podado por cota: Z_LP = 0.733333 ≤ incumbente 0.811111",
+      "nivel": 2
+    },
+    {
+      "id": 6,
+      "padre": 4,
+      "rama": "x_C1_Z1_K1 ≥ 4",
+      "Z_LP": null,
+      "valores": {},
+      "cotas": {
+        "x_C1_Z2_K1": [
+          3,
+          null
+        ],
+        "x_C1_Z1_K1": [
+          4,
+          null
+        ]
+      },
+      "accion": "Podado por infactibilidad",
+      "nivel": 2
+    }
+  ],
+  "incumbente": {
+    "Z": 0.811111111111111,
+    "valores": {
+      "x_C1_Z1_K1": 4.0,
+      "x_C1_Z2_K1": 2.0,
+      "x_C2_Z2_K1": 3.0
+    },
+    "nodo": 2
+  },
+  "software": {
+    "Z": 0.8111111111111111,
+    "estado": "Óptima",
+    "envios": [
+      [
+        "Centro A",
+        "Zona 1",
+        4
+      ],
+      [
+        "Centro A",
+        "Zona 2",
+        2
+      ],
+      [
+        "Centro B",
+        "Zona 2",
+        3
+      ]
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "prioridades": {
+    "Crítica": 4,
+    "Alta": 4,
+    "Media": 4,
+    "Baja": 4
+  },
+  "tipos_ayuda": [],
+  "centros": [],
+  "zonas": [],
+  "rutas": [],
+  "nombre": "Nuevo escenario",
+  "presupuesto_maximo": null
+}

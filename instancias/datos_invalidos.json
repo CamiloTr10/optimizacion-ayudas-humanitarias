@@ -1,0 +1,18 @@
+{
+  "nombre": "Ejemplo con errores (para demostrar la validación)",
+  "prioridades": { "Alta": 3, "Baja": 1 },
+  "tipos_ayuda": [
+    { "nombre": "Agua", "indivisible": false },
+    { "nombre": "Kit de aseo", "indivisible": true, "peso_unitario": 2 }
+  ],
+  "centros": [
+    { "nombre": "Centro 1", "capacidad_despacho": 100, "inventario": { "Agua": -50, "Kit de aseo": 10 } },
+    { "nombre": "Centro 1", "capacidad_despacho": 80, "inventario": { "Agua": 30 } }
+  ],
+  "zonas": [
+    { "nombre": "Zona A", "prioridad": "Urgentísima", "demanda": { "Agua": 40, "Kit de aseo": 2.5 } }
+  ],
+  "rutas": [
+    { "origen": "Centro 1", "destino": "Zona X", "costo": 2, "capacidad": 50 }
+  ]
+}

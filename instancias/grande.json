@@ -1,0 +1,2106 @@
+{
+  "nombre": "Instancia grande (10 centros, 25 zonas, 8 tipos)",
+  "presupuesto_maximo": null,
+  "prioridades": {
+    "Crítica": 4,
+    "Alta": 3,
+    "Media": 2,
+    "Baja": 1
+  },
+  "tipos_ayuda": [
+    {
+      "nombre": "Agua (litros)",
+      "indivisible": false,
+      "peso_unitario": 1,
+      "importancia": 1
+    },
+    {
+      "nombre": "Kit de mercado",
+      "indivisible": true,
+      "peso_unitario": 12,
+      "importancia": 1
+    },
+    {
+      "nombre": "Kit de aseo",
+      "indivisible": true,
+      "peso_unitario": 2,
+      "importancia": 1
+    },
+    {
+      "nombre": "Kit de cocina",
+      "indivisible": true,
+      "peso_unitario": 4,
+      "importancia": 1
+    },
+    {
+      "nombre": "Kit de descanso",
+      "indivisible": true,
+      "peso_unitario": 6,
+      "importancia": 1
+    },
+    {
+      "nombre": "Kit primera infancia",
+      "indivisible": true,
+      "peso_unitario": 3,
+      "importancia": 1
+    },
+    {
+      "nombre": "Medicamentos básicos (kg)",
+      "indivisible": false,
+      "peso_unitario": 1,
+      "importancia": 1
+    },
+    {
+      "nombre": "Cobija",
+      "indivisible": true,
+      "peso_unitario": 1.5,
+      "importancia": 1
+    }
+  ],
+  "centros": [
+    {
+      "nombre": "Centro 01",
+      "activo": true,
+      "capacidad_despacho": 17852,
+      "inventario": {
+        "Agua (litros)": 4886.0,
+        "Kit de mercado": 1054,
+        "Kit de aseo": 140,
+        "Kit de cocina": 284,
+        "Kit de descanso": 246,
+        "Kit primera infancia": 165,
+        "Cobija": 2179
+      },
+      "reserva_minima": {
+        "Agua (litros)": 244,
+        "Kit de mercado": 53,
+        "Kit de aseo": 7,
+        "Kit de cocina": 14,
+        "Kit de descanso": 12,
+        "Kit primera infancia": 8,
+        "Cobija": 109
+      }
+    },
+    {
+      "nombre": "Centro 02",
+      "activo": true,
+      "capacidad_despacho": 20416,
+      "inventario": {
+        "Kit de mercado": 995,
+        "Kit de aseo": 476,
+        "Kit de descanso": 886,
+        "Cobija": 1742
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 03",
+      "activo": true,
+      "capacidad_despacho": 10876,
+      "inventario": {
+        "Agua (litros)": 1553.6,
+        "Kit de mercado": 431,
+        "Kit de aseo": 561,
+        "Kit primera infancia": 179,
+        "Medicamentos básicos (kg)": 108.2,
+        "Cobija": 2023
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 04",
+      "activo": true,
+      "capacidad_despacho": 17861,
+      "inventario": {
+        "Agua (litros)": 8430.3,
+        "Kit de mercado": 137,
+        "Kit de aseo": 745,
+        "Kit de cocina": 291,
+        "Kit de descanso": 897,
+        "Kit primera infancia": 38,
+        "Medicamentos básicos (kg)": 102.8
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 05",
+      "activo": true,
+      "capacidad_despacho": 7892,
+      "inventario": {
+        "Agua (litros)": 3547.2,
+        "Kit de mercado": 423,
+        "Kit de aseo": 192,
+        "Kit de cocina": 268,
+        "Kit primera infancia": 100,
+        "Medicamentos básicos (kg)": 170.6,
+        "Cobija": 1114
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 06",
+      "activo": true,
+      "capacidad_despacho": 7385,
+      "inventario": {
+        "Agua (litros)": 4396.8,
+        "Kit de mercado": 211,
+        "Kit de descanso": 678,
+        "Kit primera infancia": 219,
+        "Medicamentos básicos (kg)": 115.4
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 07",
+      "activo": true,
+      "capacidad_despacho": 10673,
+      "inventario": {
+        "Kit de mercado": 353,
+        "Kit de aseo": 698,
+        "Kit de cocina": 248,
+        "Kit de descanso": 896,
+        "Kit primera infancia": 0,
+        "Medicamentos básicos (kg)": 156.9
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 08",
+      "activo": true,
+      "capacidad_despacho": 8291,
+      "inventario": {
+        "Agua (litros)": 7228.5,
+        "Kit de aseo": 810,
+        "Kit de cocina": 102,
+        "Kit de descanso": 119,
+        "Kit primera infancia": 30,
+        "Cobija": 815
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 09",
+      "activo": true,
+      "capacidad_despacho": 17420,
+      "inventario": {
+        "Agua (litros)": 6450.6,
+        "Kit de mercado": 1079,
+        "Kit de aseo": 343,
+        "Kit de cocina": 6,
+        "Kit de descanso": 799,
+        "Kit primera infancia": 117,
+        "Medicamentos básicos (kg)": 134.9,
+        "Cobija": 1166
+      },
+      "reserva_minima": {}
+    },
+    {
+      "nombre": "Centro 10",
+      "activo": false,
+      "capacidad_despacho": 10291,
+      "inventario": {
+        "Agua (litros)": 3393.5,
+        "Kit de mercado": 781,
+        "Kit de cocina": 282,
+        "Kit de descanso": 26,
+        "Kit primera infancia": 201,
+        "Medicamentos básicos (kg)": 209.7,
+        "Cobija": 862
+      },
+      "reserva_minima": {}
+    }
+  ],
+  "zonas": [
+    {
+      "nombre": "Zona 01",
+      "poblacion": 2486,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 8982.8,
+        "Kit de mercado": 763,
+        "Kit de aseo": 632,
+        "Medicamentos básicos (kg)": 138.2,
+        "Cobija": 1081
+      },
+      "cobertura_minima": 0.2
+    },
+    {
+      "nombre": "Zona 02",
+      "poblacion": 439,
+      "prioridad": "Alta",
+      "demanda": {
+        "Agua (litros)": 1313.9,
+        "Kit de mercado": 117,
+        "Kit de aseo": 105,
+        "Kit de cocina": 55,
+        "Kit de descanso": 97,
+        "Kit primera infancia": 16,
+        "Cobija": 182
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 03",
+      "poblacion": 421,
+      "prioridad": "Media",
+      "demanda": {
+        "Agua (litros)": 1127.9,
+        "Kit de mercado": 91,
+        "Kit de aseo": 107,
+        "Kit de cocina": 39,
+        "Kit de descanso": 65,
+        "Kit primera infancia": 26,
+        "Medicamentos básicos (kg)": 21.8,
+        "Cobija": 166
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 04",
+      "poblacion": 640,
+      "prioridad": "Baja",
+      "demanda": {
+        "Agua (litros)": 1816.3,
+        "Kit de mercado": 195,
+        "Kit de aseo": 149,
+        "Kit de cocina": 75,
+        "Kit de descanso": 124,
+        "Medicamentos básicos (kg)": 22.6,
+        "Cobija": 370
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 05",
+      "poblacion": 1630,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Kit de mercado": 418,
+        "Kit de aseo": 362,
+        "Kit de descanso": 260,
+        "Kit primera infancia": 87,
+        "Medicamentos básicos (kg)": 61.3,
+        "Cobija": 927
+      },
+      "cobertura_minima": 0.2
+    },
+    {
+      "nombre": "Zona 06",
+      "poblacion": 2045,
+      "prioridad": "Alta",
+      "demanda": {
+        "Kit de mercado": 503,
+        "Kit de aseo": 590,
+        "Kit de cocina": 236,
+        "Kit de descanso": 521,
+        "Kit primera infancia": 130,
+        "Cobija": 1300
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 07",
+      "poblacion": 856,
+      "prioridad": "Media",
+      "demanda": {
+        "Kit de mercado": 206,
+        "Kit de aseo": 269,
+        "Kit de descanso": 180,
+        "Kit primera infancia": 52,
+        "Medicamentos básicos (kg)": 48.5,
+        "Cobija": 323
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 08",
+      "poblacion": 1257,
+      "prioridad": "Baja",
+      "demanda": {
+        "Agua (litros)": 2905.4,
+        "Kit de aseo": 335,
+        "Kit de cocina": 139,
+        "Kit de descanso": 242,
+        "Kit primera infancia": 58,
+        "Cobija": 449
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 09",
+      "poblacion": 515,
+      "prioridad": "Baja",
+      "demanda": {
+        "Agua (litros)": 1118.3,
+        "Kit de mercado": 150,
+        "Kit de aseo": 108,
+        "Kit de cocina": 47,
+        "Kit de descanso": 118,
+        "Cobija": 309
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 10",
+      "poblacion": 217,
+      "prioridad": "Baja",
+      "demanda": {
+        "Agua (litros)": 569.2,
+        "Kit de mercado": 55,
+        "Kit de aseo": 41,
+        "Kit de cocina": 25,
+        "Kit de descanso": 53,
+        "Kit primera infancia": 13,
+        "Medicamentos básicos (kg)": 8.7,
+        "Cobija": 85
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 11",
+      "poblacion": 2121,
+      "prioridad": "Media",
+      "demanda": {
+        "Agua (litros)": 6894.3,
+        "Kit de mercado": 379,
+        "Kit de aseo": 478,
+        "Kit de cocina": 181,
+        "Kit de descanso": 509,
+        "Kit primera infancia": 103,
+        "Medicamentos básicos (kg)": 92.2,
+        "Cobija": 885
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 12",
+      "poblacion": 323,
+      "prioridad": "Alta",
+      "demanda": {
+        "Agua (litros)": 694.0,
+        "Kit de mercado": 96,
+        "Kit de aseo": 102,
+        "Kit de cocina": 27,
+        "Kit de descanso": 78,
+        "Kit primera infancia": 13,
+        "Medicamentos básicos (kg)": 20.2,
+        "Cobija": 186
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 13",
+      "poblacion": 2189,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 8076.6,
+        "Kit de mercado": 650,
+        "Kit de aseo": 623,
+        "Kit de descanso": 368,
+        "Kit primera infancia": 139,
+        "Medicamentos básicos (kg)": 105.8,
+        "Cobija": 831
+      },
+      "cobertura_minima": 0.2
+    },
+    {
+      "nombre": "Zona 14",
+      "poblacion": 1955,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 4222.0,
+        "Kit de mercado": 455,
+        "Kit de aseo": 394,
+        "Kit de cocina": 226,
+        "Kit de descanso": 305,
+        "Kit primera infancia": 121,
+        "Cobija": 738
+      },
+      "cobertura_minima": 0.2
+    },
+    {
+      "nombre": "Zona 15",
+      "poblacion": 1780,
+      "prioridad": "Baja",
+      "demanda": {
+        "Kit de mercado": 414,
+        "Kit de aseo": 523,
+        "Kit de descanso": 357,
+        "Kit primera infancia": 91,
+        "Medicamentos básicos (kg)": 77.4,
+        "Cobija": 1112
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 16",
+      "poblacion": 1116,
+      "prioridad": "Alta",
+      "demanda": {
+        "Agua (litros)": 2683.1,
+        "Kit de mercado": 357,
+        "Kit de aseo": 247,
+        "Kit de cocina": 127,
+        "Kit de descanso": 162,
+        "Medicamentos básicos (kg)": 53.6,
+        "Cobija": 513
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 17",
+      "poblacion": 638,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 1618.0,
+        "Kit de mercado": 172,
+        "Kit de cocina": 82,
+        "Kit de descanso": 152,
+        "Kit primera infancia": 23,
+        "Medicamentos básicos (kg)": 25.8,
+        "Cobija": 263
+      },
+      "cobertura_minima": 0.2
+    },
+    {
+      "nombre": "Zona 18",
+      "poblacion": 1328,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 3545.5,
+        "Kit de aseo": 334,
+        "Kit de cocina": 113,
+        "Kit de descanso": 196,
+        "Kit primera infancia": 68,
+        "Medicamentos básicos (kg)": 73.2,
+        "Cobija": 859
+      },
+      "cobertura_minima": 0.2
+    },
+    {
+      "nombre": "Zona 19",
+      "poblacion": 472,
+      "prioridad": "Alta",
+      "demanda": {
+        "Agua (litros)": 1604.2,
+        "Kit de mercado": 93,
+        "Kit de aseo": 133,
+        "Kit de cocina": 56,
+        "Kit de descanso": 109,
+        "Kit primera infancia": 26,
+        "Medicamentos básicos (kg)": 18.8
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 20",
+      "poblacion": 1850,
+      "prioridad": "Media",
+      "demanda": {
+        "Agua (litros)": 4949.9,
+        "Kit de cocina": 175,
+        "Kit de descanso": 398,
+        "Kit primera infancia": 74,
+        "Medicamentos básicos (kg)": 75.9,
+        "Cobija": 1069
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 21",
+      "poblacion": 197,
+      "prioridad": "Media",
+      "demanda": {
+        "Agua (litros)": 469.8,
+        "Kit de mercado": 43,
+        "Kit de aseo": 49,
+        "Kit de cocina": 16,
+        "Kit de descanso": 45,
+        "Medicamentos básicos (kg)": 7.3,
+        "Cobija": 79
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 22",
+      "poblacion": 726,
+      "prioridad": "Media",
+      "demanda": {
+        "Agua (litros)": 2347.9,
+        "Kit de mercado": 194,
+        "Kit de aseo": 208,
+        "Kit de descanso": 178,
+        "Kit primera infancia": 34,
+        "Medicamentos básicos (kg)": 33.4,
+        "Cobija": 446
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 23",
+      "poblacion": 927,
+      "prioridad": "Baja",
+      "demanda": {
+        "Agua (litros)": 2778.0,
+        "Kit de mercado": 251,
+        "Kit de cocina": 77,
+        "Kit de descanso": 231,
+        "Kit primera infancia": 36,
+        "Medicamentos básicos (kg)": 47.8,
+        "Cobija": 393
+      },
+      "cobertura_minima": 0.0
+    },
+    {
+      "nombre": "Zona 24",
+      "poblacion": 694,
+      "prioridad": "Crítica",
+      "demanda": {
+        "Agua (litros)": 2140.4,
+        "Kit de mercado": 173,
+        "Kit de aseo": 159,
+        "Kit de cocina": 70,
+        "Kit de descanso": 114,
+        "Kit primera infancia": 38,
+        "Medicamentos básicos (kg)": 29.4
+      },
+      "cobertura_minima": 0.2
+    },
+    {
+      "nombre": "Zona 25",
+      "poblacion": 1653,
+      "prioridad": "Alta",
+      "demanda": {
+        "Agua (litros)": 5598.5,
+        "Kit de mercado": 428,
+        "Kit de aseo": 313,
+        "Kit de cocina": 155,
+        "Kit de descanso": 304,
+        "Medicamentos básicos (kg)": 63.5,
+        "Cobija": 662
+      },
+      "cobertura_minima": 0.0
+    }
+  ],
+  "rutas": [
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 01",
+      "costo": 3.8,
+      "capacidad": 14779,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 01",
+      "costo": 8.1,
+      "capacidad": 13894,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 01",
+      "costo": 9.2,
+      "capacidad": 8023,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 01",
+      "costo": 4.4,
+      "capacidad": 6753,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 01",
+      "costo": 7.8,
+      "capacidad": 15947,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 01",
+      "costo": 9.6,
+      "capacidad": 10826,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 01",
+      "costo": 4.9,
+      "capacidad": 10612,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 01",
+      "costo": 4.7,
+      "capacidad": 15218,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 01",
+      "costo": 9.2,
+      "capacidad": 8129,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 02",
+      "costo": 4.6,
+      "capacidad": 1904,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 02",
+      "costo": 4.5,
+      "capacidad": 2221,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 02",
+      "costo": 3.0,
+      "capacidad": 1854,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 02",
+      "costo": 3.5,
+      "capacidad": 1657,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 02",
+      "costo": 2.1,
+      "capacidad": 3580,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 02",
+      "costo": 3.1,
+      "capacidad": 3226,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 02",
+      "costo": 8.2,
+      "capacidad": 2926,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 02",
+      "costo": 6.2,
+      "capacidad": 2493,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 03",
+      "costo": 2.6,
+      "capacidad": 2501,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 03",
+      "costo": 6.7,
+      "capacidad": 2688,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 03",
+      "costo": 4.4,
+      "capacidad": 1083,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 03",
+      "costo": 6.9,
+      "capacidad": 1033,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 03",
+      "costo": 5.0,
+      "capacidad": 2649,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 03",
+      "costo": 2.4,
+      "capacidad": 2931,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 03",
+      "costo": 9.4,
+      "capacidad": 2358,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 03",
+      "costo": 1.4,
+      "capacidad": 2349,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 04",
+      "costo": 7.5,
+      "capacidad": 4033,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 04",
+      "costo": 9.2,
+      "capacidad": 4762,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 04",
+      "costo": 4.9,
+      "capacidad": 2366,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 04",
+      "costo": 7.8,
+      "capacidad": 1949,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 04",
+      "costo": 7.5,
+      "capacidad": 5219,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 04",
+      "costo": 7.7,
+      "capacidad": 2925,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 04",
+      "costo": 3.4,
+      "capacidad": 3024,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 04",
+      "costo": 3.5,
+      "capacidad": 2613,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 04",
+      "costo": 8.4,
+      "capacidad": 3035,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 05",
+      "costo": 1.3,
+      "capacidad": 5803,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 05",
+      "costo": 9.1,
+      "capacidad": 7057,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 05",
+      "costo": 8.5,
+      "capacidad": 3012,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 05",
+      "costo": 3.7,
+      "capacidad": 4109,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 05",
+      "costo": 4.7,
+      "capacidad": 7554,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 05",
+      "costo": 2.0,
+      "capacidad": 4026,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 05",
+      "costo": 6.6,
+      "capacidad": 4654,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 05",
+      "costo": 6.3,
+      "capacidad": 5165,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 05",
+      "costo": 2.0,
+      "capacidad": 6182,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 06",
+      "costo": 5.5,
+      "capacidad": 6261,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 06",
+      "costo": 5.9,
+      "capacidad": 4131,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 06",
+      "costo": 5.5,
+      "capacidad": 9505,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 06",
+      "costo": 3.3,
+      "capacidad": 11642,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 06",
+      "costo": 2.5,
+      "capacidad": 7489,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 06",
+      "costo": 2.5,
+      "capacidad": 6508,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 06",
+      "costo": 5.2,
+      "capacidad": 9867,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 06",
+      "costo": 8.1,
+      "capacidad": 10717,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 07",
+      "costo": 3.2,
+      "capacidad": 3346,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 07",
+      "costo": 5.8,
+      "capacidad": 1803,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 07",
+      "costo": 1.2,
+      "capacidad": 1440,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 07",
+      "costo": 5.9,
+      "capacidad": 2712,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 07",
+      "costo": 2.6,
+      "capacidad": 3728,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 07",
+      "costo": 6.1,
+      "capacidad": 2982,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 07",
+      "costo": 3.4,
+      "capacidad": 3915,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 07",
+      "costo": 8.4,
+      "capacidad": 2736,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 07",
+      "costo": 6.4,
+      "capacidad": 1488,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 07",
+      "costo": 3.5,
+      "capacidad": 3504,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 08",
+      "costo": 6.2,
+      "capacidad": 3768,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 08",
+      "costo": 8.7,
+      "capacidad": 3221,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 08",
+      "costo": 5.2,
+      "capacidad": 4157,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 08",
+      "costo": 9.5,
+      "capacidad": 4820,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 08",
+      "costo": 6.7,
+      "capacidad": 2138,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 08",
+      "costo": 6.0,
+      "capacidad": 3925,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 08",
+      "costo": 6.2,
+      "capacidad": 3884,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 08",
+      "costo": 1.5,
+      "capacidad": 4288,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 08",
+      "costo": 2.4,
+      "capacidad": 4823,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 09",
+      "costo": 5.6,
+      "capacidad": 2932,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 09",
+      "costo": 7.9,
+      "capacidad": 3302,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 09",
+      "costo": 8.2,
+      "capacidad": 2184,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 09",
+      "costo": 5.5,
+      "capacidad": 3041,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 09",
+      "costo": 9.9,
+      "capacidad": 3392,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 09",
+      "costo": 2.4,
+      "capacidad": 3991,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 09",
+      "costo": 2.9,
+      "capacidad": 1954,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 09",
+      "costo": 4.1,
+      "capacidad": 2408,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 10",
+      "costo": 7.2,
+      "capacidad": 827,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 10",
+      "costo": 5.7,
+      "capacidad": 1285,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 10",
+      "costo": 2.4,
+      "capacidad": 866,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 10",
+      "costo": 9.6,
+      "capacidad": 1688,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 10",
+      "costo": 4.2,
+      "capacidad": 1553,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 10",
+      "costo": 8.9,
+      "capacidad": 1465,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 10",
+      "costo": 7.1,
+      "capacidad": 714,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 11",
+      "costo": 4.3,
+      "capacidad": 8966,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 11",
+      "costo": 2.7,
+      "capacidad": 11683,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 11",
+      "costo": 8.2,
+      "capacidad": 8321,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 11",
+      "costo": 7.4,
+      "capacidad": 13471,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 11",
+      "costo": 7.1,
+      "capacidad": 5533,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 11",
+      "costo": 7.2,
+      "capacidad": 14286,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 11",
+      "costo": 2.8,
+      "capacidad": 9984,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 11",
+      "costo": 8.7,
+      "capacidad": 5848,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 11",
+      "costo": 6.9,
+      "capacidad": 6692,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 11",
+      "costo": 1.3,
+      "capacidad": 15390,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 12",
+      "costo": 7.3,
+      "capacidad": 2058,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 12",
+      "costo": 5.4,
+      "capacidad": 2584,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 12",
+      "costo": 6.4,
+      "capacidad": 2618,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 12",
+      "costo": 7.3,
+      "capacidad": 1664,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 12",
+      "costo": 1.1,
+      "capacidad": 1048,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 12",
+      "costo": 8.2,
+      "capacidad": 2304,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 12",
+      "costo": 3.6,
+      "capacidad": 1697,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 12",
+      "costo": 6.8,
+      "capacidad": 1053,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 13",
+      "costo": 1.1,
+      "capacidad": 6377,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 13",
+      "costo": 4.5,
+      "capacidad": 16086,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 13",
+      "costo": 8.8,
+      "capacidad": 12446,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 13",
+      "costo": 8.9,
+      "capacidad": 8824,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 13",
+      "costo": 8.0,
+      "capacidad": 14497,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 13",
+      "costo": 7.5,
+      "capacidad": 9223,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 13",
+      "costo": 6.2,
+      "capacidad": 14746,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 13",
+      "costo": 6.4,
+      "capacidad": 11643,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 13",
+      "costo": 3.5,
+      "capacidad": 14995,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 13",
+      "costo": 3.9,
+      "capacidad": 16973,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 14",
+      "costo": 8.2,
+      "capacidad": 6965,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 14",
+      "costo": 4.6,
+      "capacidad": 12964,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 14",
+      "costo": 7.6,
+      "capacidad": 6763,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 14",
+      "costo": 5.1,
+      "capacidad": 12739,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 14",
+      "costo": 6.3,
+      "capacidad": 7420,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 14",
+      "costo": 8.3,
+      "capacidad": 11399,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 14",
+      "costo": 7.9,
+      "capacidad": 9959,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 14",
+      "costo": 2.5,
+      "capacidad": 7935,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 14",
+      "costo": 5.0,
+      "capacidad": 10232,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 14",
+      "costo": 4.4,
+      "capacidad": 11310,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 15",
+      "costo": 6.1,
+      "capacidad": 5898,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 15",
+      "costo": 4.0,
+      "capacidad": 3144,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 15",
+      "costo": 2.3,
+      "capacidad": 5159,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 15",
+      "costo": 4.0,
+      "capacidad": 7669,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 15",
+      "costo": 8.8,
+      "capacidad": 3879,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 15",
+      "costo": 3.6,
+      "capacidad": 5647,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 15",
+      "costo": 2.7,
+      "capacidad": 7287,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 15",
+      "costo": 4.1,
+      "capacidad": 3852,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 15",
+      "costo": 4.2,
+      "capacidad": 4950,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 15",
+      "costo": 3.2,
+      "capacidad": 5752,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 16",
+      "costo": 8.0,
+      "capacidad": 8021,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 16",
+      "costo": 3.6,
+      "capacidad": 6965,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 16",
+      "costo": 4.6,
+      "capacidad": 4138,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 16",
+      "costo": 7.4,
+      "capacidad": 7231,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 16",
+      "costo": 6.9,
+      "capacidad": 6715,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 16",
+      "costo": 2.2,
+      "capacidad": 3034,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 16",
+      "costo": 2.7,
+      "capacidad": 3755,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 16",
+      "costo": 1.3,
+      "capacidad": 5965,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 16",
+      "costo": 4.8,
+      "capacidad": 3891,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 17",
+      "costo": 6.1,
+      "capacidad": 2766,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 17",
+      "costo": 4.8,
+      "capacidad": 4688,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 17",
+      "costo": 5.5,
+      "capacidad": 2594,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 17",
+      "costo": 2.8,
+      "capacidad": 2833,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 17",
+      "costo": 9.3,
+      "capacidad": 3532,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 17",
+      "costo": 7.5,
+      "capacidad": 2718,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 18",
+      "costo": 5.0,
+      "capacidad": 3643,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 18",
+      "costo": 7.6,
+      "capacidad": 4904,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 18",
+      "costo": 8.1,
+      "capacidad": 2630,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 18",
+      "costo": 4.4,
+      "capacidad": 3501,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 18",
+      "costo": 2.3,
+      "capacidad": 6609,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 18",
+      "costo": 3.5,
+      "capacidad": 6626,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 18",
+      "costo": 4.4,
+      "capacidad": 2731,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 18",
+      "costo": 2.5,
+      "capacidad": 3201,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 19",
+      "costo": 9.9,
+      "capacidad": 2463,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 19",
+      "costo": 4.9,
+      "capacidad": 2757,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 19",
+      "costo": 8.5,
+      "capacidad": 2040,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 19",
+      "costo": 8.1,
+      "capacidad": 1943,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 19",
+      "costo": 5.3,
+      "capacidad": 1811,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 19",
+      "costo": 8.3,
+      "capacidad": 2436,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 19",
+      "costo": 5.5,
+      "capacidad": 2345,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 19",
+      "costo": 6.0,
+      "capacidad": 1584,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 19",
+      "costo": 9.9,
+      "capacidad": 2155,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 20",
+      "costo": 5.5,
+      "capacidad": 4463,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 20",
+      "costo": 9.3,
+      "capacidad": 3892,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 20",
+      "costo": 8.9,
+      "capacidad": 7099,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 20",
+      "costo": 7.3,
+      "capacidad": 4493,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 20",
+      "costo": 3.4,
+      "capacidad": 6170,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 20",
+      "costo": 5.1,
+      "capacidad": 6570,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 20",
+      "costo": 2.3,
+      "capacidad": 4554,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 21",
+      "costo": 1.4,
+      "capacidad": 527,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 21",
+      "costo": 3.0,
+      "capacidad": 1183,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 21",
+      "costo": 6.5,
+      "capacidad": 684,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 21",
+      "costo": 4.6,
+      "capacidad": 882,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 21",
+      "costo": 7.7,
+      "capacidad": 1298,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 21",
+      "costo": 4.2,
+      "capacidad": 1288,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 21",
+      "costo": 2.1,
+      "capacidad": 1180,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 21",
+      "costo": 3.3,
+      "capacidad": 1019,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 21",
+      "costo": 2.1,
+      "capacidad": 1097,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 22",
+      "costo": 9.9,
+      "capacidad": 4041,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 22",
+      "costo": 2.3,
+      "capacidad": 3066,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 22",
+      "costo": 1.9,
+      "capacidad": 2478,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 22",
+      "costo": 8.8,
+      "capacidad": 3694,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 22",
+      "costo": 1.3,
+      "capacidad": 2969,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 22",
+      "costo": 4.4,
+      "capacidad": 3030,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 22",
+      "costo": 6.1,
+      "capacidad": 4310,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 22",
+      "costo": 3.7,
+      "capacidad": 3473,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 22",
+      "costo": 9.9,
+      "capacidad": 2895,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 22",
+      "costo": 9.8,
+      "capacidad": 6033,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 23",
+      "costo": 9.2,
+      "capacidad": 3771,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 23",
+      "costo": 5.4,
+      "capacidad": 5213,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 23",
+      "costo": 5.7,
+      "capacidad": 3231,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 23",
+      "costo": 2.7,
+      "capacidad": 3175,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 23",
+      "costo": 5.7,
+      "capacidad": 3124,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 23",
+      "costo": 6.1,
+      "capacidad": 3835,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 23",
+      "costo": 1.1,
+      "capacidad": 6336,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 23",
+      "costo": 9.7,
+      "capacidad": 2764,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 24",
+      "costo": 6.7,
+      "capacidad": 4499,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 24",
+      "costo": 8.0,
+      "capacidad": 2500,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 24",
+      "costo": 1.1,
+      "capacidad": 4297,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 24",
+      "costo": 8.3,
+      "capacidad": 4606,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 24",
+      "costo": 3.5,
+      "capacidad": 2402,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 24",
+      "costo": 6.8,
+      "capacidad": 4430,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 24",
+      "costo": 6.1,
+      "capacidad": 4212,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 24",
+      "costo": 8.0,
+      "capacidad": 2023,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 01",
+      "destino": "Zona 25",
+      "costo": 4.6,
+      "capacidad": 8421,
+      "disponible": false
+    },
+    {
+      "origen": "Centro 02",
+      "destino": "Zona 25",
+      "costo": 6.6,
+      "capacidad": 7540,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 03",
+      "destino": "Zona 25",
+      "costo": 4.0,
+      "capacidad": 13213,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 04",
+      "destino": "Zona 25",
+      "costo": 1.5,
+      "capacidad": 7779,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 05",
+      "destino": "Zona 25",
+      "costo": 6.1,
+      "capacidad": 10201,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 06",
+      "destino": "Zona 25",
+      "costo": 7.7,
+      "capacidad": 5129,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 07",
+      "destino": "Zona 25",
+      "costo": 7.9,
+      "capacidad": 12107,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 08",
+      "destino": "Zona 25",
+      "costo": 4.6,
+      "capacidad": 10315,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 09",
+      "destino": "Zona 25",
+      "costo": 4.9,
+      "capacidad": 10680,
+      "disponible": true
+    },
+    {
+      "origen": "Centro 10",
+      "destino": "Zona 25",
+      "costo": 6.7,
+      "capacidad": 8446,
+      "disponible": true
+    }
+  ]
+}

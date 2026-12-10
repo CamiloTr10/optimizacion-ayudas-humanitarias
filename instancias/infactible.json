@@ -1,0 +1,22 @@
+{
+  "nombre": "Instancia infactible (cobertura mínima imposible por capacidad de ruta)",
+  "presupuesto_maximo": null,
+  "prioridades": { "Crítica": 4, "Media": 2 },
+  "tipos_ayuda": [
+    { "nombre": "Kit familiar", "indivisible": true, "peso_unitario": 3, "importancia": 1 }
+  ],
+  "centros": [
+    { "nombre": "Centro A", "activo": true, "capacidad_despacho": 20, "inventario": { "Kit familiar": 10 } },
+    { "nombre": "Centro B", "activo": true, "capacidad_despacho": 10, "inventario": { "Kit familiar": 4 } }
+  ],
+  "zonas": [
+    { "nombre": "Zona 1", "poblacion": 50, "prioridad": "Crítica", "cobertura_minima": 1.0, "demanda": { "Kit familiar": 5 } },
+    { "nombre": "Zona 2", "poblacion": 60, "prioridad": "Media", "demanda": { "Kit familiar": 6 } }
+  ],
+  "rutas": [
+    { "origen": "Centro A", "destino": "Zona 1", "costo": 2, "capacidad": 12, "disponible": true },
+    { "origen": "Centro A", "destino": "Zona 2", "costo": 3, "capacidad": 30, "disponible": true },
+    { "origen": "Centro B", "destino": "Zona 1", "costo": 1, "capacidad": 30, "disponible": false },
+    { "origen": "Centro B", "destino": "Zona 2", "costo": 1, "capacidad": 30, "disponible": true }
+  ]
+}
