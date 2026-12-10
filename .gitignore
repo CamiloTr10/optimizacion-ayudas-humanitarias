@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+tmp/
+
+# Configuración local del editor
+.github/
+.vscode/
